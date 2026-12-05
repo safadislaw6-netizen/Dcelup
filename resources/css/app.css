@@ -1,0 +1,415 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none !important;
+}
+
+/* ==========================================================================
+   LIGHT MODE THEME SYSTEM (KHUSUS AREA SETELAH MASUK)
+   Semua teks di mode terang WAJIB berwarna hitam/gelap agar terlihat jelas!
+   Teks font putih DILARANG di mode terang kecuali di atas tombol/badge warna solid.
+   ========================================================================== */
+
+html.dark {
+    color-scheme: dark;
+}
+
+html.light {
+    color-scheme: light;
+}
+
+/* 1. Latar Belakang Kanvas (Canvas & Body) */
+html.light body,
+html.light main,
+html.light .bg-slate-950,
+html.light .bg-gray-950,
+html.light .bg-slate-900,
+html.light .bg-slate-900\/90,
+html.light .bg-slate-900\/95,
+html.light .bg-slate-900\/80,
+html.light .bg-slate-900\/70,
+html.light .bg-slate-900\/60,
+html.light .bg-slate-900\/50,
+html.light .bg-slate-950\/95,
+html.light .bg-slate-950\/90,
+html.light .bg-slate-950\/80,
+html.light .bg-slate-950\/70,
+html.light .bg-slate-950\/60 {
+    background-color: #f8fafc !important; /* slate-50 */
+    color: #0f172a !important; /* hitam pekat */
+}
+
+/* 2. Kartu & Permukaan Putih (White Surface Cards) */
+html.light .rounded-2xl.border,
+html.light .rounded-3xl.border,
+html.light .rounded-xl.border,
+html.light div.bg-slate-900,
+html.light div.bg-slate-900\/90,
+html.light div.bg-slate-900\/80,
+html.light section.bg-slate-900,
+html.light section.bg-slate-900\/90,
+html.light a.bg-slate-900,
+html.light a.bg-slate-900\/90 {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+    color: #0f172a !important;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
+}
+
+/* Secondary surface (tags, pills, code) */
+html.light .bg-slate-800,
+html.light .bg-slate-800\/80,
+html.light .bg-slate-800\/60,
+html.light .bg-slate-800\/40,
+html.light .bg-gray-800 {
+    background-color: #f1f5f9 !important; /* slate-100 */
+    border-color: #cbd5e1 !important;
+    color: #0f172a !important;
+}
+
+/* Borders */
+html.light .border-slate-800,
+html.light .border-slate-800\/80,
+html.light .border-slate-800\/60,
+html.light .border-slate-800\/50,
+html.light .border-slate-800\/40,
+html.light .border-slate-700,
+html.light .border-slate-700\/80,
+html.light .border-slate-700\/60 {
+    border-color: #e2e8f0 !important; /* slate-200 */
+}
+
+/* ==========================================================================
+   ATURAN WARNA TEKS MODE TERANG: SEMUA TEKS MENJADI HITAM / GELAP
+   ========================================================================== */
+
+/* Semua judul h1-h6 menjadi hitam pekat */
+html.light h1,
+html.light h2,
+html.light h3,
+html.light h4,
+html.light h5,
+html.light h6 {
+    color: #0f172a !important; /* slate-900 */
+}
+
+/* Semua teks yang tadinya text-white, text-slate-100/200/300/400 MENJADI HITAM/GELAP */
+html.light .text-white,
+html.light .text-slate-100,
+html.light .text-slate-200,
+html.light .text-slate-300,
+html.light .text-gray-100,
+html.light .text-gray-200,
+html.light .text-gray-300 {
+    color: #0f172a !important; /* hitam pekat */
+}
+
+/* Teks sekunder, deskripsi, subtitle menjadi dark slate */
+html.light p,
+html.light .text-slate-400,
+html.light .text-gray-400,
+html.light .text-slate-500,
+html.light .text-gray-500 {
+    color: #334155 !important; /* slate-700 */
+}
+
+/* Angka metrik statistik (3xl, 2xl, 4xl, font-extrabold) wajib hitam pekat */
+html.light .text-3xl,
+html.light .text-4xl,
+html.light .text-2xl,
+html.light .font-extrabold,
+html.light .font-black {
+    color: #0f172a !important;
+}
+
+/* Warna aksen di mode terang: dipergelap agar kontras tinggi di atas putih */
+html.light .text-amber-400,
+html.light .text-amber-300 {
+    color: #b45309 !important; /* amber-700 */
+}
+
+html.light .text-emerald-400,
+html.light .text-emerald-300 {
+    color: #047857 !important; /* emerald-700 */
+}
+
+html.light .text-blue-400,
+html.light .text-blue-300 {
+    color: #1d4ed8 !important; /* blue-700 */
+}
+
+html.light .text-rose-400,
+html.light .text-rose-300,
+html.light .text-red-400 {
+    color: #b91c1c !important; /* red-700 */
+}
+
+/* ==========================================================================
+   HERO BANNER SAMBUTAN DI MODE TERANG
+   ========================================================================== */
+
+html.light section[class*="from-amber-50"],
+html.light div[class*="from-amber-50"] {
+    background-image: linear-gradient(to right, #fffbeb, #ffffff, #fef2f2) !important;
+    border-color: #fde68a !important;
+}
+
+html.light section[class*="from-amber-50"] h1,
+html.light div[class*="from-amber-50"] h1 {
+    color: #0f172a !important;
+}
+
+html.light section[class*="from-amber-50"] p,
+html.light div[class*="from-amber-50"] p {
+    color: #334155 !important;
+}
+
+html.light section[class*="from-amber-50"] a:not([class*="from-red-600"]),
+html.light div[class*="from-amber-50"] a:not([class*="from-red-600"]) {
+    background-color: #ffffff !important;
+    border-color: #cbd5e1 !important;
+    color: #0f172a !important;
+}
+
+html.light section[class*="from-amber-50"] a:not([class*="from-red-600"]):hover,
+html.light div[class*="from-amber-50"] a:not([class*="from-red-600"]):hover {
+    background-color: #f8fafc !important;
+    border-color: #94a3b8 !important;
+    color: #0f172a !important;
+}
+
+/* ==========================================================================
+   PENGECUALIAN KHUSUS: TOMBOL WARNA SOLID (TETAP TEKS PUTIH AGAR TERBACA)
+   ========================================================================== */
+
+html.light a[class*="from-red-600"][class*="to-amber-600"],
+html.light a[class*="from-red-600"][class*="to-amber-600"] *,
+html.light button[class*="from-red-600"][class*="to-amber-600"],
+html.light button[class*="from-red-600"][class*="to-amber-600"] *,
+html.light a.bg-gradient-to-r[class*="from-red-600"],
+html.light a.bg-gradient-to-r[class*="from-red-600"] *,
+html.light button.bg-gradient-to-r[class*="from-red-600"],
+html.light button.bg-gradient-to-r[class*="from-red-600"] *,
+html.light a[class*="bg-red-600"],
+html.light a[class*="bg-red-600"] *,
+html.light button[class*="bg-red-600"],
+html.light button[class*="bg-red-600"] *,
+html.light a[class*="bg-emerald-600"],
+html.light a[class*="bg-emerald-600"] *,
+html.light button[class*="bg-emerald-600"],
+html.light button[class*="bg-emerald-600"] *,
+html.light a[class*="bg-blue-600"],
+html.light a[class*="bg-blue-600"] *,
+html.light button[class*="bg-blue-600"],
+html.light button[class*="bg-blue-600"] *,
+html.light a[class*="bg-cyan-600"],
+html.light a[class*="bg-cyan-600"] *,
+html.light button[class*="bg-cyan-600"],
+html.light button[class*="bg-cyan-600"] *,
+html.light .btn-primary,
+html.light .btn-primary * {
+    color: #ffffff !important; /* teks putih di atas tombol solid */
+}
+
+/* ==========================================================================
+   SIDEBAR DI MODE TERANG
+   ========================================================================== */
+
+html.light aside {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+}
+
+html.light aside p {
+    color: #475569 !important; /* slate-600 untuk judul section */
+}
+
+html.light aside nav a:not([class*="from-red-600"]) {
+    color: #1e293b !important;
+    background-color: transparent !important;
+}
+
+html.light aside nav a:not([class*="from-red-600"]) span {
+    color: #1e293b !important;
+}
+
+html.light aside nav a:not([class*="from-red-600"]) svg {
+    color: #64748b !important;
+}
+
+html.light aside nav a:not([class*="from-red-600"]):hover {
+    background-color: #f1f5f9 !important;
+    color: #b45309 !important;
+}
+
+html.light aside nav a:not([class*="from-red-600"]):hover span,
+html.light aside nav a:not([class*="from-red-600"]):hover svg {
+    color: #b45309 !important;
+}
+
+html.light aside nav a[class*="from-red-600"],
+html.light aside nav a[class*="from-red-600"] *,
+html.light aside nav a[class*="from-red-600"] svg {
+    color: #ffffff !important; /* menu aktif tetap teks putih */
+}
+
+/* ==========================================================================
+   HEADER & USER MENU DI MODE TERANG
+   ========================================================================== */
+
+html.light header {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    border-color: #e2e8f0 !important;
+}
+
+html.light header span,
+html.light header p,
+html.light header a:not([class*="from-red-600"]):not([class*="bg-red-600"]) {
+    color: #0f172a !important; /* semua teks header hitam pekat */
+}
+
+html.light header svg {
+    color: #475569 !important;
+}
+
+/* User dropdown modal pop-up */
+html.light [class*="origin-top-right"] {
+    background-color: #ffffff !important;
+    border-color: #e2e8f0 !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+}
+
+html.light [class*="origin-top-right"] p,
+html.light [class*="origin-top-right"] span {
+    color: #0f172a !important;
+}
+
+html.light [class*="origin-top-right"] a {
+    color: #1e293b !important;
+}
+
+html.light [class*="origin-top-right"] a:hover {
+    background-color: #f1f5f9 !important;
+    color: #0f172a !important;
+}
+
+html.light [class*="origin-top-right"] a svg {
+    color: #64748b !important;
+}
+
+html.light [class*="origin-top-right"] button[class*="text-red-600"],
+html.light [class*="origin-top-right"] button[class*="text-red-400"] {
+    color: #dc2626 !important;
+}
+
+html.light [class*="origin-top-right"] button[class*="text-red-600"]:hover,
+html.light [class*="origin-top-right"] button[class*="text-red-400"]:hover {
+    background-color: #fef2f2 !important;
+    color: #b91c1c !important;
+}
+
+/* ==========================================================================
+   FORM INPUT, SELECT, TEXTAREA DI MODE TERANG
+   ========================================================================== */
+
+html.light input[type="text"],
+html.light input[type="email"],
+html.light input[type="password"],
+html.light input[type="number"],
+html.light input[type="tel"],
+html.light input[type="search"],
+html.light textarea,
+html.light select {
+    background-color: #ffffff !important;
+    border-color: #cbd5e1 !important;
+    color: #0f172a !important; /* teks input hitam pekat */
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+    color: #64748b !important;
+}
+
+/* ==========================================================================
+   TABEL TRANSAKSI & PESANAN DI MODE TERANG
+   ========================================================================== */
+
+html.light table {
+    border-color: #e2e8f0 !important;
+}
+
+html.light thead tr {
+    background-color: #f8fafc !important;
+    border-color: #e2e8f0 !important;
+}
+
+html.light thead th {
+    color: #334155 !important; /* slate-700 */
+    border-color: #e2e8f0 !important;
+}
+
+html.light tbody tr {
+    border-color: #f1f5f9 !important;
+    background-color: #ffffff !important;
+}
+
+html.light tbody td {
+    color: #0f172a !important; /* teks sel tabel hitam pekat */
+}
+
+html.light tbody tr:hover {
+    background-color: #f8fafc !important;
+}
+
+/* ==========================================================================
+   BADGE STATUS & KARTU REKAP DI MODE TERANG
+   ========================================================================== */
+
+html.light .bg-amber-500\/10,
+html.light .bg-amber-100 {
+    background-color: #fef3c7 !important;
+    color: #92400e !important;
+}
+html.light .border-amber-500\/30,
+html.light .border-amber-300 {
+    border-color: #fcd34d !important;
+}
+
+html.light .bg-emerald-500\/10,
+html.light .bg-emerald-950\/50,
+html.light .bg-emerald-100 {
+    background-color: #d1fae5 !important;
+    color: #065f46 !important;
+}
+html.light .border-emerald-500\/30,
+html.light .border-emerald-300 {
+    border-color: #6ee7b7 !important;
+}
+
+html.light .bg-red-600\/20,
+html.light .bg-red-950\/50,
+html.light .bg-red-950\/40,
+html.light .bg-red-100 {
+    background-color: #fee2e2 !important;
+    color: #991b1b !important;
+}
+html.light .border-red-500\/30,
+html.light .border-red-300 {
+    border-color: #fca5a5 !important;
+}
+
+html.light .bg-indigo-500\/10,
+html.light .bg-indigo-950\/30,
+html.light .bg-indigo-100 {
+    background-color: #e0e7ff !important;
+    color: #3730a3 !important;
+}
+
+html.light .bg-cyan-500\/10,
+html.light .bg-cyan-950\/30,
+html.light .bg-cyan-100 {
+    background-color: #cffafe !important;
+    color: #155e75 !important;
+}
