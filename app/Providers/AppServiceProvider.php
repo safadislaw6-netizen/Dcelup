@@ -11,6 +11,7 @@ use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Str;
+use Illuminate\Support\Facades\URL;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -27,6 +28,9 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+         if (request()->header('X-Forwarded-Proto') === 'https') {
+            URL::forceScheme('https');
+        }
         View::composer('*', function ($view) {
             // Bagikan pengaturan outlet toko ke seluruh tampilan (termasuk portal resmi)
             $view->with('storeSetting', StoreSetting::current());
